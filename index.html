@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M.affan Afyga</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stye.css">
+</head>
+
+<body>
+  <header class="text-center py-10 bg-gradient-to-r from-fuchsia-700/70 via-purple-700/60 to-indigo-700/70 backdrop-blur-md soft-shadow">
+    <h1 class="text-5xl font-extrabold mb-2 tracking-wide text-pink-200">M.Affan Afyga</h1>
+    <p class="text-lg italic text-pink-100">241401141</p>
+  </header>
+
+  <nav class="sticky top-0 z-50 flex justify-center gap-10 py-4 bg-white/10 backdrop-blur-md border-b border-white/20 shadow-lg">
+    <a href="#" class="nav-link text-lg font-semibold" onclick="showSection('html')">Mengenal Dasar Web</a>
+    <a href="#" class="nav-link text-lg font-semibold" onclick="showSection('tata-cara')">Cara Membuat Website</a>
+    <a href="#" class="nav-link text-lg font-semibold" onclick="showSection('kesan-pesan')">Kesan & Pesan</a>
+  </nav>
+
+  <main class="max-w-4xl mx-auto p-8 bg-white/10 rounded-3xl mt-10 shadow-2xl backdrop-blur-sm border border-white/20">
+
+    <section id="html" class="active">
+      <h2 class="text-3xl font-semibold mb-4 text-pink-300">Mengenal HTML, CSS, JavaScript & Tailwind</h2>
+      <p class="mb-4 text-pink-100 leading-relaxed">
+        <strong>HTML</strong> adalah struktur dasar dari halaman web.<br>
+        <strong>CSS</strong> menambahkan gaya seperti warna, bentuk, dan layout.<br>
+        <strong>JavaScript</strong> memberi interaktivitas pada website.<br>
+        <strong>Tailwind CSS</strong> mempercepat proses desain dengan class utility siap pakai.
+      </p>
+      <div class="bg-indigo-800/40 p-4 rounded-lg border border-pink-300/30">
+        <p class="mb-2 text-pink-200">Contoh kode sederhana:</p>
+        <pre class="bg-black/40 p-3 rounded text-sm overflow-x-auto text-pink-100">
+&lt;h1 class="text-pink-400 text-3xl font-bold"&gt;Halo Dunia!&lt;/h1&gt;
+        </pre>
+      </div>
+    </section>
+
+    <section id="tata-cara">
+      <h2 class="text-3xl font-semibold mb-4 text-pink-300">Tata Cara Membuat Website Sederhana</h2>
+      <ol class="list-decimal ml-6 space-y-2 text-pink-100">
+        <li>Buka teks editor seperti <strong>VS Code</strong>.</li>
+        <li>Buat file <code>index.html</code> untuk struktur halaman.</li>
+        <li>Gunakan <code>Tailwind CSS</code> agar tampilan cepat rapi dan modern.</li>
+        <li>Tambahkan <code>script.js</code> untuk interaktivitas.</li>
+        <li>Buka di browser untuk melihat hasilnya!</li>
+      </ol>
+      <div class="mt-4 bg-purple-700/30 p-4 rounded-lg border border-pink-400/30">
+        <p><strong>Tips:</strong> Gunakan kombinasi warna yang serasi, padding cukup, dan animasi halus agar website terlihat profesional.</p>
+      </div>
+    </section>
+
+    <section id="kesan-pesan">
+      <h2 class="text-3xl font-semibold mb-4 text-pink-300">Kesan & Pesan Belajar Pemrograman Web</h2>
+      <p class="mb-4 text-pink-100">
+        Belajar pemrograman web sangat menarik karena setiap baris kode menghasilkan sesuatu yang bisa langsung dilihat dan dibanggakan.
+      </p>
+      <p class="mb-4 text-pink-100">
+        Dengan HTML, CSS, JavaScript, dan Tailwind, saya belajar bagaimana menggabungkan logika dan seni menjadi satu karya digital.
+      </p>
+      <blockquote class="italic text-pink-200 border-l-4 border-pink-300 pl-4">
+        “Koding bukan hanya tentang logika — tapi juga tentang menciptakan keindahan digital.”
+      </blockquote>
+    </section>
+  </main>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
